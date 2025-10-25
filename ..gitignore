@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.env
+# Discord bot data
+invite_data.json
+announce_channel.json
+join_channel.json
+# Replit
+.replit
+replit.nix
+uv.lock
